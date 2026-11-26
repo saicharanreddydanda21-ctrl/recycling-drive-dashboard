@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-11-26 11:55:43",
+    "action": "login",
+    "user": "user",
+    "details": "User logged in"
+  },
+  {
+    "timestamp": "2026-11-26 11:58:32",
+    "action": "login",
+    "user": "user",
+    "details": "User logged in"
+  },
+  {
+    "timestamp": "2026-11-26 12:17:43",
+    "action": "login",
+    "user": "user",
+    "details": "User logged in"
+  },
+  {
+    "timestamp": "2026-11-26 12:28:01",
+    "action": "login",
+    "user": "admin",
+    "details": "User logged in"
+  },
+  {
+    "timestamp": "2026-11-26 13:20:04",
+    "action": "login",
+    "user": "admin",
+    "details": "User logged in"
+  },
+  {
+    "timestamp": "2026-11-26 13:27:30",
+    "action": "record_updated",
+    "user": "admin",
+    "details": "Newspapers (ID: a1b2c3d1)"
+  },
+  {
+    "timestamp": "2026-11-26 14:09:55",
+    "action": "logout",
+    "user": "admin",
+    "details": "User logged out"
+  },
+  {
+    "timestamp": "2026-11-26 14:19:28",
+    "action": "login",
+    "user": "user",
+    "details": "User logged in"
+  }
+]

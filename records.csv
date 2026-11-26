@@ -1,0 +1,51 @@
+id,date,category,item_name,quantity,unit,collector,location,notes
+a1b2c3d1,2026-10-01,Paper,Newspapers,12.5,kg,Alice,Main Campus,Good condition
+a1b2c3d2,2026-10-02,Plastic,PET Bottles,45.0,items,Bob,Cafeteria,Sorted
+a1b2c3d3,2026-10-02,Glass,Glass Bottles,8.75,kg,Charlie,Library,
+a1b2c3d4,2026-10-03,Metal,Aluminum Cans,32.0,items,Diana,Sports Complex,Bulk pickup
+a1b2c3d5,2026-10-04,Cardboard,Shipping Boxes,25.3,kg,Eve,Admin Block,Needs cleaning
+a1b2c3d6,2026-10-05,Organic Waste,Food Scraps,18.9,kg,Frank,Cafeteria,Sorted
+a1b2c3d7,2026-10-05,Paper,Office Paper,34.2,kg,Grace,Admin Block,Good condition
+a1b2c3d8,2026-10-06,Electronics,Old Phones,5.0,items,Hank,Lab Wing,
+a1b2c3d9,2026-10-07,Plastic,HDPE Containers,67.4,items,Alice,Hostel A,Sorted
+a1b2c310,2026-10-07,Textiles,Old Clothes,14.8,bags,Bob,Hostel B,Good condition
+a1b2c311,2026-10-08,Batteries,AA Batteries,120.0,items,Charlie,Lab Wing,Needs cleaning
+a1b2c312,2026-10-09,Glass,Jars,22.5,items,Diana,Cafeteria,
+a1b2c313,2026-10-10,Paper,Magazines,9.6,kg,Eve,Library,Sorted
+a1b2c314,2026-10-10,Metal,Steel Cans,41.0,items,Frank,Parking Lot,Bulk pickup
+a1b2c315,2026-10-11,Cardboard,Cereal Boxes,15.7,bags,Grace,Hostel A,
+a1b2c316,2026-10-12,Plastic,Food Packaging,28.3,kg,Hank,Cafeteria,Needs cleaning
+a1b2c317,2026-10-13,Organic Waste,Yard Waste,55.0,kg,Alice,Sports Complex,Bulk pickup
+a1b2c318,2026-10-14,Paper,Envelopes,3.2,kg,Bob,Admin Block,
+a1b2c319,2026-10-14,Electronics,Keyboards,8.0,items,Charlie,Lab Wing,Good condition
+a1b2c320,2026-10-15,Glass,Window Glass,6.4,kg,Diana,Admin Block,Needs cleaning
+a1b2c321,2026-10-16,Metal,Copper Wire,2.8,kg,Eve,Lab Wing,
+a1b2c322,2026-10-16,Textiles,Towels,7.5,bags,Frank,Hostel B,Sorted
+a1b2c323,2026-10-17,Plastic,Plastic Bags,95.0,items,Grace,Main Campus,Bulk pickup
+a1b2c324,2026-10-18,Cardboard,Egg Cartons,38.0,items,Hank,Cafeteria,
+a1b2c325,2026-10-19,Paper,Notebooks,21.0,kg,Alice,Library,Good condition
+a1b2c326,2026-10-20,Batteries,Laptop Batteries,3.0,items,Bob,Lab Wing,Needs cleaning
+a1b2c327,2026-10-20,Organic Waste,Coffee Grounds,11.2,kg,Charlie,Cafeteria,Sorted
+a1b2c328,2026-10-21,Glass,Light Bulbs,15.0,items,Diana,Admin Block,
+a1b2c329,2026-10-22,Metal,Tin Foil,4.6,kg,Eve,Cafeteria,Sorted
+a1b2c330,2026-10-22,Plastic,Straws,142.0,items,Frank,Cafeteria,Bulk pickup
+a1b2c331,2026-10-23,Electronics,Cables,12.0,items,Grace,Lab Wing,
+a1b2c332,2026-10-24,Textiles,Bed Sheets,6.0,bags,Hank,Hostel A,Good condition
+a1b2c333,2026-10-24,Paper,Newspapers,48.5,kg,Alice,Main Campus,Bulk pickup
+a1b2c334,2026-10-25,Cardboard,Toilet Rolls,60.0,items,Bob,Hostel B,
+a1b2c335,2026-10-26,Organic Waste,Fruit Peels,7.3,kg,Charlie,Cafeteria,Sorted
+a1b2c336,2026-10-26,Metal,Aluminum Cans,88.0,items,Diana,Sports Complex,Bulk pickup
+a1b2c337,2026-10-27,Glass,Glass Bottles,19.4,kg,Eve,Parking Lot,Needs cleaning
+a1b2c338,2026-10-28,Plastic,PET Bottles,73.0,items,Frank,Main Campus,Sorted
+a1b2c339,2026-10-29,Batteries,Car Batteries,2.0,items,Grace,Parking Lot,Needs cleaning
+a1b2c340,2026-10-29,Paper,Office Paper,27.8,kg,Hank,Admin Block,
+a1b2c341,2026-10-30,Cardboard,Shipping Boxes,42.1,kg,Alice,Admin Block,Bulk pickup
+a1b2c342,2026-10-31,Electronics,Circuit Boards,3.5,kg,Bob,Lab Wing,
+a1b2c343,2026-11-01,Textiles,Shoes,10.0,items,Charlie,Hostel A,Good condition
+a1b2c344,2026-11-02,Organic Waste,Food Scraps,23.6,kg,Diana,Cafeteria,Sorted
+a1b2c345,2026-11-03,Plastic,HDPE Containers,36.0,items,Eve,Hostel B,
+a1b2c346,2026-11-04,Metal,Steel Cans,54.0,items,Frank,Parking Lot,Bulk pickup
+a1b2c347,2026-11-05,Glass,Jars,17.0,items,Grace,Cafeteria,Sorted
+a1b2c348,2026-11-06,Paper,Magazines,11.4,kg,Hank,Library,
+a1b2c349,2026-11-07,Batteries,Button Cells,50.0,items,Alice,Lab Wing,Needs cleaning
+a1b2c350,2026-11-08,Other,Tetra Paks,29.0,items,Bob,Main Campus,Sorted
